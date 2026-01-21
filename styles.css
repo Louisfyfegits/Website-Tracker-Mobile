@@ -1,0 +1,74 @@
+body {
+    margin: 0 auto;
+    padding: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 300;
+    max-width: 302px;
+}
+
+input {
+ width: 100%;
+ border: 1px solid black;
+ margin: 10px auto 10px;
+ border-radius: 5px;
+ font-size: 16px; /* Prevents auto-zoom on iOS when input is focused */
+}
+
+button {
+background-color: rgb(127, 140, 255);
+color: white;
+border: none;
+padding-top: 10px;
+padding-bottom: 10px;
+padding-left: 20px;
+padding-right: 20px;
+border-radius: 10px;
+margin-left: 10px;
+display: inline-block; 
+}
+
+label {
+    margin-top: 20px;
+    color: rgb(127, 140, 255);
+    font-weight: 900;
+}
+
+#alert-label {
+    color: red;
+    font-size: 11px;
+    font-weight: 100;
+    margin-left: 10px;
+    display: block;
+}
+
+#alert-label[hidden] {
+    display: none !important;
+}
+
+#delete-btn {
+    background-color: white;
+    border: 1px solid rgb(127, 140, 255);
+    color: rgb(127, 140, 255)
+
+}
+
+
+ul {
+   margin-top: 20px;
+   list-style: none;
+   padding-left: 0;
+}
+
+
+li {
+    margin-top: 5px;
+}
+
+a {
+    color: rgb(127, 140, 255);
+    margin-left: 15px;
+}
+
+
+
+
